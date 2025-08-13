@@ -1,0 +1,21 @@
+ .tabla-precios {
+            width: 80%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        .tabla-precios th, .tabla-precios td {
+            border: 1px solid #b0b0b0;
+            padding: 10px;
+            text-align: center;
+        }
+        .tabla-precios th {
+            background-color: #004a8f;
+            color: #ffffff;
+        }
+        .tabla-precios tr:nth-child(even) {
+            background-color: #eaf4ff;
+        }
+        .tabla-precios tr:hover {
+            background-color: #d1e7ff;
+        }
